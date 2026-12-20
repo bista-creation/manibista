@@ -140,6 +140,53 @@ export const licenceFeesGuide = {
   ],
 } as const;
 
+export const menuCostingWorkbook = {
+  slug: "restaurant-menu-costing-workbook",
+  path: "/blog/restaurant-menu-costing-workbook",
+  title:
+    "The Restaurant Menu Costing Workbook: Recipe Yields, Plate Cost, and Menu Engineering (2026)",
+  description:
+    "A fill-in workbook for costing a Nepali restaurant menu: usable yield, recipe cards, plate cost, food-cost percentage, contribution margin, prime cost, and menu engineering — with worked examples in NPR.",
+  excerpt:
+    "A fill-in workbook that follows one plate of chicken momo from the supplier invoice to the guest bill, then across the whole menu: yields, recipe cards, portion cost, contribution margin, and menu engineering.",
+  navLabel: "Restaurant Menu Costing Workbook",
+  navDescription: "Recipe yields, plate cost and menu engineering",
+  category: "Toolkit",
+  published: "2026-12-20",
+  updated: "2026-12-20",
+  readingMinutes: 20,
+  wordCount: 4400,
+  author: {
+    name: "Chef Mani Bista",
+    role: "Private chef · Kathmandu",
+    path: "/story",
+    image: images.portrait,
+  },
+  image: images.plateTwo,
+  keywords: [
+    "restaurant menu costing",
+    "restaurant menu costing workbook",
+    "food cost percentage",
+    "plate cost",
+    "portion cost",
+    "recipe yield",
+    "usable yield",
+    "restaurant food cost Nepal",
+    "menu engineering",
+    "contribution margin restaurant",
+    "prime cost restaurant",
+    "restaurant pricing Nepal",
+    "recipe costing template",
+    "restaurant menu pricing",
+    "food cost calculator Nepal",
+    "Nepal restaurant menu engineering",
+    "restaurant portion control",
+    "how to cost a menu",
+    "restaurant food cost formula",
+    "restaurant menu engineering matrix",
+  ],
+} as const;
+
 export const articleSections: ArticleSection[] = [
   {
     id: "industry",
@@ -479,7 +526,103 @@ export const licenceFeesSections: ArticleSection[] = [
   },
 ];
 
+export const menuCostingSections: ArticleSection[] = [
+  {
+    id: "short-version",
+    number: "01",
+    title: "The short version: how a menu is costed",
+    shortTitle: "The short version",
+  },
+  {
+    id: "why",
+    number: "02",
+    title: "Why menu costing makes or breaks a Nepali restaurant",
+    shortTitle: "Why costing matters",
+  },
+  {
+    id: "yield",
+    number: "03",
+    title: "Purchase units, edible yield, and usable cost",
+    shortTitle: "Yield and usable cost",
+  },
+  {
+    id: "recipe-card",
+    number: "04",
+    title: "The recipe card: costing a dish line by line",
+    shortTitle: "The recipe card",
+  },
+  {
+    id: "batch",
+    number: "05",
+    title: "Batch cooking, shared prep, and the spice problem",
+    shortTitle: "Sub-recipes and batches",
+  },
+  {
+    id: "pricing",
+    number: "06",
+    title:
+      "From portion cost to menu price: food-cost %, contribution margin, and prime cost",
+    shortTitle: "From cost to price",
+  },
+  {
+    id: "engineering",
+    number: "07",
+    title: "Menu engineering: stars, ploughhorses, puzzles, and dogs",
+    shortTitle: "Menu engineering",
+  },
+  {
+    id: "market",
+    number: "08",
+    title: "Willingness to pay: checking the price against the room",
+    shortTitle: "Willingness to pay",
+  },
+  {
+    id: "nepal",
+    number: "09",
+    title:
+      "Costing for the Nepali menu: VAT, service charge, seasonality, and inflation",
+    shortTitle: "Nepal specifics",
+  },
+  {
+    id: "waste",
+    number: "10",
+    title: "Wastage, spoilage, and the drift between paper and plate",
+    shortTitle: "Waste and variance",
+  },
+  {
+    id: "software",
+    number: "11",
+    title: "Spreadsheet, POS, or both: keeping the workbook alive",
+    shortTitle: "Spreadsheet and POS",
+  },
+  {
+    id: "team",
+    number: "12",
+    title: "Training the team on portion control",
+    shortTitle: "Team and portion control",
+  },
+  {
+    id: "rhythm",
+    number: "13",
+    title: "The weekly and monthly costing rhythm",
+    shortTitle: "The costing rhythm",
+  },
+  {
+    id: "faq",
+    number: "14",
+    title: "Frequently asked questions",
+    shortTitle: "FAQ",
+  },
+  {
+    id: "method",
+    number: "15",
+    title: "Method, assumptions, and further reading",
+    shortTitle: "Method and assumptions",
+  },
+];
+
 export const publishedArticles = [
+  menuCostingWorkbook,
   licenceFeesGuide,
   startupCostGuide,
   restaurantGuide,
@@ -499,12 +642,6 @@ export const businessNavigation = [
 ];
 
 export const upcomingArticles = [
-  {
-    title: "The restaurant menu costing workbook",
-    description:
-      "A fill-in template for recipe yields, plate costs, contribution margins, and menu engineering.",
-    category: "Toolkit",
-  },
   {
     title: "The Nepal food licensing checklist",
     description:

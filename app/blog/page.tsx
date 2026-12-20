@@ -5,6 +5,8 @@ import {
   articleSections,
   licenceFeesGuide,
   licenceFeesSections,
+  menuCostingSections,
+  menuCostingWorkbook,
   restaurantGuide,
   startupCostGuide,
   startupCostSections,
@@ -71,13 +73,13 @@ export default function BlogIndexPage() {
 
           <article className="journal-featured">
             <Link
-              href={licenceFeesGuide.path}
+              href={menuCostingWorkbook.path}
               className="journal-featured-media"
-              aria-label={licenceFeesGuide.title}
+              aria-label={menuCostingWorkbook.title}
             >
               <Image
-                src={licenceFeesGuide.image.src}
-                alt={licenceFeesGuide.image.alt}
+                src={menuCostingWorkbook.image.src}
+                alt={menuCostingWorkbook.image.alt}
                 fill
                 priority
                 sizes="(max-width: 1024px) 92vw, 58vw"
@@ -85,29 +87,29 @@ export default function BlogIndexPage() {
               />
               <span className="journal-featured-shade" aria-hidden="true" />
               <span className="journal-featured-badge">
-                {licenceFeesGuide.category}
+                {menuCostingWorkbook.category}
               </span>
             </Link>
 
             <div className="journal-featured-body">
-              <p className="eyebrow">Official 2083/84 guide</p>
+              <p className="eyebrow">New toolkit · December 2026</p>
               <h2 className="display journal-featured-title">
-                <Link href={licenceFeesGuide.path}>
-                  Restaurant Licence Fees in Nepal
+                <Link href={menuCostingWorkbook.path}>
+                  The Restaurant Menu Costing Workbook
                 </Link>
               </h2>
               <p className="journal-featured-copy">
-                {licenceFeesGuide.excerpt}
+                {menuCostingWorkbook.excerpt}
               </p>
 
               <div className="journal-meta">
-                <span>{licenceFeesGuide.readingMinutes} min read</span>
-                <span>Published {formatDate(licenceFeesGuide.published)}</span>
-                <span>{licenceFeesSections.length} sections</span>
+                <span>{menuCostingWorkbook.readingMinutes} min read</span>
+                <span>Published {formatDate(menuCostingWorkbook.published)}</span>
+                <span>{menuCostingSections.length} sections</span>
               </div>
 
-              <Link href={licenceFeesGuide.path} className="btn btn-gold">
-                Read the licence guide
+              <Link href={menuCostingWorkbook.path} className="btn btn-gold">
+                Open the costing workbook
                 <ArrowRight className="arrow h-4 w-4" />
               </Link>
             </div>
@@ -120,14 +122,41 @@ export default function BlogIndexPage() {
           <div className="journal-section-head">
             <p className="eyebrow">Also published</p>
             <p className="journal-section-note">
-              The investment model and the operating guide that sit alongside
-              the licence file.
+              The licence file, the investment model, and the operating guide
+              that sit alongside the workbook.
             </p>
           </div>
 
           <div className="journal-grid">
             <article className="journal-card">
               <p className="journal-card-index">01</p>
+              <p className="journal-card-category">
+                {licenceFeesGuide.category}
+              </p>
+              <h2 className="journal-card-title">
+                <Link
+                  href={licenceFeesGuide.path}
+                  className="journal-card-link"
+                >
+                  Restaurant Licence Fees in Nepal
+                </Link>
+              </h2>
+              <p className="journal-card-copy">{licenceFeesGuide.excerpt}</p>
+              <div className="journal-meta journal-card-meta">
+                <span>{licenceFeesGuide.readingMinutes} min read</span>
+                <span>{licenceFeesSections.length} sections</span>
+              </div>
+              <Link
+                href={licenceFeesGuide.path}
+                className="journal-card-cta"
+              >
+                Read the licence guide
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </article>
+
+            <article className="journal-card">
+              <p className="journal-card-index">02</p>
               <p className="journal-card-category">
                 {startupCostGuide.category}
               </p>
@@ -154,7 +183,7 @@ export default function BlogIndexPage() {
             </article>
 
             <article className="journal-card">
-              <p className="journal-card-index">02</p>
+              <p className="journal-card-index">03</p>
               <p className="journal-card-category">
                 {restaurantGuide.category}
               </p>
@@ -242,6 +271,12 @@ export default function BlogIndexPage() {
             "Source-based guides to opening, licensing, and costing a restaurant in Nepal.",
           path: "/blog",
           posts: [
+            {
+              title: menuCostingWorkbook.title,
+              path: menuCostingWorkbook.path,
+              description: menuCostingWorkbook.description,
+              datePublished: menuCostingWorkbook.published,
+            },
             {
               title: licenceFeesGuide.title,
               path: licenceFeesGuide.path,

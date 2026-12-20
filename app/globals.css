@@ -2922,6 +2922,12 @@ html.lenis body {
   background: var(--line);
 }
 
+@media (min-width: 768px) {
+  .journal-grid:has(> .journal-card:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .journal-card {
   position: relative;
   padding: clamp(1.5rem, 3vw, 2.2rem);
